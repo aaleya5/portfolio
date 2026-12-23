@@ -11,6 +11,8 @@ A walkable pixel Vadodara. React and Vite, no other runtime dependencies.
 
 All text is in `src/content.js`. Entries marked `sample: true` are made up and show a "Sample" tag on the page: replace the text and delete the flag. Give a project an `app: 'https://...'` to get an "Open the app" button. Replace the résumé at `public/aaleya-boxwala-resume.pdf`.
 
+
+
 ## Where things are
 
 - `src/pixel/`: the art, drawn in code. `sprites.js` is Aaleya, the cat and Magru; `world.js` is the city.
